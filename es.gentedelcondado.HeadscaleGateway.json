@@ -25,8 +25,8 @@
       "sources": [
         {
           "type": "file",
-          "url": "https://github.com/Gente-del-Condado/headscale_gateway_ynh/releases/download/server-v1.4.20/headscale-gateway-linux-amd64",
-          "sha256": "90dbc1437b738ef67e814f5ed14ccc51876b68927d828e67db661f0e1ea8b892",
+          "url": "https://github.com/Gente-del-Condado/headscale_gateway_ynh/releases/download/server-v1.4.21/headscale-gateway-linux-amd64",
+          "sha256": "126e3a5298d4489fbfd141f667b7a44d7cafe3e5e473d656f0b552f18e38cc85",
           "dest-filename": "headscale-gateway",
           "only-arches": [
             "x86_64"
@@ -34,8 +34,8 @@
         },
         {
           "type": "file",
-          "url": "https://github.com/Gente-del-Condado/headscale_gateway_ynh/releases/download/server-v1.4.20/headscale-gateway-linux-arm64",
-          "sha256": "590b793b033dcfb262d622d9c694f9c20fd63e1fb837cdb9706282416aa3474b",
+          "url": "https://github.com/Gente-del-Condado/headscale_gateway_ynh/releases/download/server-v1.4.21/headscale-gateway-linux-arm64",
+          "sha256": "16e398bef60aa4a48aa147ba231a88f4d7c9a61804bf692100abdf462b793c28",
           "dest-filename": "headscale-gateway",
           "only-arches": [
             "aarch64"
